@@ -71,12 +71,17 @@ img{
     gap:20px;
 }
 .main-nav a{
-    font-size:12px;
+    font-size:15px;
     color:#c2cad6;
+    padding: 0 10px;
     transition:.25s;
 }
-.main-nav a:hover,.main-nav a:focus{
+.main-nav a:hover{
     color:var(--gold);
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(255, 171, 2, 0.726);
+    border-radius: 8px;
+    padding: 0 10px;
 }
 .header-cta,.btn{
     display:inline-flex;
@@ -573,7 +578,17 @@ details p{
 .avatarr{
     border-radius: 50%;
 }
-
+.fa-circle-user{
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+    transition: transform .25s, box-shadow .25s;
+}
+.fa-circle-user:hover {
+        color:var(--gold);
+    transform:translateY(-3px);
+    box-shadow:0 12px 28px rgba(255, 171, 2, 0.726);
+}
 .profile-sidebar h2 {
     font-size: 19px;
 }
